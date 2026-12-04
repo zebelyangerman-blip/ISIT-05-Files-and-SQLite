@@ -1,0 +1,12 @@
+{
+  "students": [
+    "Ilya",
+    "Galina",
+    "Igor"
+  ],
+  "marks": [
+    1,
+    2,
+    3
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "fresh_virtual_environment": true,
+  "python": "3.12.14",
+  "steps": [
+    {
+      "package": "numpy==2.3.5",
+      "exit_code": 0
+    },
+    {
+      "package": "pandas==2.2.3",
+      "exit_code": 0
+    },
+    {
+      "package": "seaborn==0.13.2",
+      "exit_code": 0
+    }
+  ],
+  "all_successful": true
+}

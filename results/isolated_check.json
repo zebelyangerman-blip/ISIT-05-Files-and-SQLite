@@ -1,0 +1,42 @@
+{
+  "project": "Module_05",
+  "isolated_archive_extraction": true,
+  "tests_passed": 12,
+  "commands": [
+    {
+      "script": "exercise_5_1.py",
+      "exit_code": 0
+    },
+    {
+      "script": "exercise_5_3.py",
+      "exit_code": 0
+    },
+    {
+      "script": "exercise_5_4.py",
+      "exit_code": 0
+    },
+    {
+      "script": "exercise_5_5.py",
+      "exit_code": 0
+    },
+    {
+      "script": "exercise_5_6.py",
+      "exit_code": 0
+    },
+    {
+      "script": "exercise_5_7.py",
+      "exit_code": 0
+    }
+  ],
+  "fresh_kernel": true,
+  "execution_backend": "ipykernel.inprocess",
+  "executed_code_cells": 8,
+  "embedded_png_outputs": 0,
+  "error_outputs": 0,
+  "nbformat_valid": true,
+  "input_files_unchanged": true,
+  "reproduced_result_files": [
+    "results/to_json.json",
+    "results/csv_rows.txt"
+  ]
+}

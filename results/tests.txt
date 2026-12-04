@@ -1,0 +1,17 @@
+test_csv_quoted_comma_and_multiline (test_exercises.FileExercises.test_csv_quoted_comma_and_multiline) ... ok
+test_json_cyrillic_and_empty (test_exercises.FileExercises.test_json_cyrillic_and_empty) ... ok
+test_json_length_mismatch (test_exercises.FileExercises.test_json_length_mismatch) ... ok
+test_json_source_roundtrip (test_exercises.FileExercises.test_json_source_roundtrip) ... ok
+test_missing_text_file (test_exercises.FileExercises.test_missing_text_file) ... ok
+test_sqlite_invalid_path (test_exercises.FileExercises.test_sqlite_invalid_path) ... ok
+test_sqlite_real_connection_and_close (test_exercises.FileExercises.test_sqlite_real_connection_and_close) ... ok
+test_terminal_changes_only_child_directory (test_exercises.FileExercises.test_terminal_changes_only_child_directory) ... ok
+test_text_empty_file (test_exercises.FileExercises.test_text_empty_file) ... ok
+test_text_preserves_blank_lines_and_spaces (test_exercises.FileExercises.test_text_preserves_blank_lines_and_spaces) ... ok
+test_text_source (test_exercises.FileExercises.test_text_source) ... ok
+test_titanic_original (test_exercises.FileExercises.test_titanic_original) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.006s
+
+OK

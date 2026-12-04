@@ -1,0 +1,20 @@
+5.3. Реальная первичная установка в отдельное чистое виртуальное окружение.
+Среда: Python 3.12.14. Устанавливались закреплённые учебные версии.
+Служебные строки загрузки, индекса пакетов и временные абсолютные пути исключены.
+Сохранены фактические команды, сообщения об успешной установке и коды завершения.
+
+COMMAND: python -m pip install --upgrade numpy==2.3.5
+Installing collected packages: numpy
+Successfully installed numpy-2.3.5
+EXIT: 0
+COMMAND: python -m pip install --upgrade pandas==2.2.3
+Installing collected packages: pytz, tzdata, python-dateutil, pandas
+Successfully installed pandas-2.2.3 python-dateutil-4.0.0 pytz-2026.6 tzdata-2026.6
+EXIT: 0
+COMMAND: python -m pip install --upgrade seaborn==0.13.2
+Installing collected packages: pyparsing, pillow, packaging, kiwisolver, fonttools, cycler, contourpy, matplotlib, seaborn
+Successfully installed contourpy-1.4.0 cycler-0.12.1 fonttools-4.69.1 kiwisolver-1.5.1 matplotlib-3.11.2 packaging-26.4 pillow-13.0.0 pyparsing-3.3.3 seaborn-0.13.2
+EXIT: 0
+
+Проверка установленных версий в том же окружении:
+{'numpy': '2.3.5', 'pandas': '2.2.3', 'seaborn': '0.13.2'}
